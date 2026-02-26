@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f5f5;
+}
+header {
+  background: #007bff;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+.controls {
+  padding: 1rem;
+  background: #ffffff;
+  border-bottom: 1px solid #ddd;
+}
+.controls label {
+  margin-right: 0.5rem;
+}
+main {
+  padding: 1rem;
+}
+#workoutContainer table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+}
+#workoutContainer th, #workoutContainer td {
+  border: 1px solid #ddd;
+  padding: 0.5rem;
+  text-align: left;
+}
+#workoutContainer th {
+  background: #f0f0f0;
+}
+#saveButton {
+  display: block;
+  margin: 0 auto 1rem;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+}
+#logContainer {
+  background: #ffffff;
+  border: 1px solid #ddd;
+  padding: 1rem;
+}
+#logContainer h2 {
+  margin-top: 0;
+}
